@@ -11,16 +11,32 @@
 // Все основные данные свадьбы находятся здесь.
 // ------------------------------------------------------
 
+// Remove the previous section anchor from the URL.
+if (window.location.hash) {
+
+    history.replaceState(
+        null,
+        "",
+        window.location.pathname + window.location.search
+    );
+
+}
+
+// Reset scroll position when the page opens.
+window.addEventListener("pageshow", () => {
+
+    document.documentElement.style.scrollBehavior = "auto";
+
+    window.scrollTo(0, 0);
+
+});
+
 const weddingConfig = {
     date: "2027-08-13T00:00:00",
-
-    venueName: "Место проведения уточняется",
-
-    venueAddress: "Название площадки и точный адрес будут опубликованы дополнительно",
-
-    venueShort: "Уточняется",
-
-    mapUrl: ""
+    venueName: "Нью-Ветлуга – Парк",
+    venueAddress: "Костромская область, город Шарья, Нью-Ветлуга – Парк.",
+    venueShort: "Нью-Ветлуга – Парк",
+    mapUrl: "https://yandex.ru/maps/org/nyu_vetluga_park/190888257286/?ll=45.396135%2C58.339108&mode=search&sctx=ZAAAAAgBEAAaKAoSCcQihh3GukZAEZ1jQPZ6J01AEhIJDVUxlX7C0T8RhbTGoBNCtz8iBgABAgMEBSgKOABArYQGSAFqAnJ1nQHNzMw9oAEAqAEAvQEMC%2BwWwgEGhs7OjscFggIa0YjQsNGA0YzRjyDRgtGD0YAg0LHQsNC30LCKAgCSAgUxMDcwNJoCDGRlc2t0b3AtbWFwcw%3D%3D&sll=45.396135%2C58.339108&sspn=0.222294%2C0.072715&text=%D1%88%D0%B0%D1%80%D1%8C%D1%8F%20%D1%82%D1%83%D1%80%20%D0%B1%D0%B0%D0%B7%D0%B0&z=12.65"
 };
 
 
