@@ -12,9 +12,9 @@
   <link rel="stylesheet" href="styles.css" />
   <script defer src="script.js"></script>
 </head>
-<body>
+<body id="top">
   <div class="page-grain" aria-hidden="true"></div>
-  <header class="site-header" id="top">
+  <header class="site-header">
     <a class="brand" href="#top" aria-label="В начало страницы">К <span>&</span> У</a>
     <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
       <span></span><span></span>
@@ -23,6 +23,7 @@
       <a href="#invitation">Приглашение</a>
       <a href="#details">Детали дня</a>
       <a href="#dress-code">Дресс-код</a>
+      <a href="#gifts">Пожелания</a>
       <a href="#location">Место встречи</a>
     </nav>
     <a class="header-date" href="#details">13 · 08 · 2027</a>
@@ -138,21 +139,62 @@
           <div class="swatch-wrap"><span class="swatch" style="--swatch:#c6aa9f"></span><small>кофейный</small></div>
         </div>
         <p class="dress-note">Не обязательно подбирать образ строго по палитре — главное, чтобы вам было комфортно. Просим только избегать ярких неоновых цветов.</p>
+        <p class="dress-white-note">
+          И ещё одна маленькая просьба: пусть белый цвет в этот день
+          останется за невестой. Будем признательны, если вы выберете
+          для своего образа другие оттенки.
+      </p>
       </div>
     </section>
 
+    <section class="gift-section section-pad" id="gifts">
+        <div class="gift-photo" aria-hidden="true"></div>
+        <div class="gift-copy reveal">
+            <div class="section-kicker">
+                04 <span>·</span> Несколько слов от нас
+            </div>
+
+            <p class="script-line">С теплом и благодарностью</p>
+
+            <h2>Ваше внимание<br /><em>бесценно</em></h2>
+
+            <p class="gift-description">
+                Самым главным подарком для нас станет ваше присутствие
+                и возможность разделить этот особенный день вместе.
+            </p>
+
+            <p class="gift-description">
+                Если вы захотите дополнить поздравление подарком,
+                будем благодарны за денежный подарок — он станет
+                приятным вкладом в наше общее будущее.
+            </p>
+
+            <p class="gift-note">
+                И небольшая просьба: пожалуйста, не дарите нам цветы.
+                Нам будет гораздо приятнее получить их денежный
+                эквивалент и сохранить ваше внимание в чём-то,
+                что будет радовать нас долгие годы.
+            </p>
+
+        </div>
+
+    </section>
+
+
     <section class="location section-pad" id="location">
-      <div class="section-kicker reveal">04 <span>·</span> Место встречи</div>
+      <div class="section-kicker reveal">05 <span>·</span> Место встречи</div>
       <div class="location-panel reveal">
         <div class="location-copy">
           <p class="script-line">Увидимся совсем скоро</p>
           <h2>До встречи<br /><em>в августе</em></h2>
-          <p class="location-intro">Мы выбираем место, в котором будет особенно приятно провести этот день вместе с вами. Как только площадка будет подтверждена, здесь появятся её название, адрес и ссылка на маршрут.</p>
+          <p class="location-intro">Мы выбрали особенное место, где будем рады провести с вами этот важный день.
+              Нас ждёт уютная атмосфера, приятная компания и незабываемые моменты. Будем рады видеть вас рядом!
+              Ниже вы можете посмотреть, где находится площадка, и построить удобный маршрут.</p>
           <div class="venue-info">
             <span class="venue-pin">⌖</span>
             <div><strong id="venue-name">Место проведения уточняется</strong><small id="venue-address">Название площадки и точный адрес будут опубликованы дополнительно</small></div>
           </div>
-          <a class="map-link" id="map-link" href="#location" hidden target="_blank" rel="noopener noreferrer">Открыть маршрут <span>↗</span></a>
+          <a class="map-link" id="map-link" href="#location" hidden target="_blank" rel="noopener noreferrer">Открыть маршрут</a>
         </div>
         <div class="location-art" aria-hidden="true">
           <div class="art-circle"></div>
